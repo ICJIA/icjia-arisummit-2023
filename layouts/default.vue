@@ -1,13 +1,9 @@
 <template>
   <v-app>
-    
-    <sidebar/>
+    <sidebar />
     <v-content>
-     
       <nuxt />
-      
     </v-content>
-   
   </v-app>
 </template>
 
@@ -19,11 +15,11 @@ import { EventBus } from '@/event-bus.js'
 export default {
   name: 'App',
   components: {
-    Sidebar
+    Sidebar,
   },
   data() {
     return {
-      currentPage: null
+      currentPage: null,
     }
   },
   computed: {},
@@ -33,7 +29,7 @@ export default {
        * If scrolling caused a new page to come into view, fire event to change the color of the sidebar icon.
        */
       EventBus.$emit('pageUpdate', newValue)
-    }
+    },
   },
 
   mounted() {
@@ -44,11 +40,11 @@ export default {
     let page = document.querySelectorAll('.page')
     let pages = {}
     let p = 0
-    let offset = 0
+    let offset = 10
     /**
      * ... determine offset ...
      */
-    Array.prototype.forEach.call(page, function(e) {
+    Array.prototype.forEach.call(page, function (e) {
       pages[e.id] = e.offsetTop
     })
     /**
@@ -56,7 +52,8 @@ export default {
      */
     window.onscroll = () => {
       const scrollPosition =
-        document.documentElement.scrollTop || document.body.scrollTop
+        document.documentElement.scrollTop + offset ||
+        document.body.scrollTop + offset
       for (p in pages) {
         if (pages[p] <= scrollPosition) {
           /**
@@ -76,6 +73,6 @@ export default {
       }
     }
   },
-  methods: {}
+  methods: {},
 }
 </script>
