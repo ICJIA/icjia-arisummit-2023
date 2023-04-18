@@ -45,7 +45,7 @@ export default {
       EventBus.$emit('toggleSidebar')
     },
     gotoIcjia() {
-      location.href = 'http://www.icjia.state.il.us'
+      location.href = 'https://icjia.illinois.gov'
     },
   },
 }

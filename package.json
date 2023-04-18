@@ -14,7 +14,8 @@
     "deploy": "node generateManifest.js && nuxt build && nuxt export",
     "serve": "nuxt serve",
     "scripts": "node generateManifest.js",
-    "precommit": "npm run lint"
+    "precommit": "npm run lint",
+    "generate:serve": "node generateManifest.js && nuxt generate && nuxt serve"
   },
   "dependencies": {
     "@nuxtjs/axios": "^5.12.2",

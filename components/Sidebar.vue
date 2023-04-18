@@ -46,11 +46,11 @@
             :src="require('@/assets/img/logo-white.png')"
             class="logo"
             height="40"
-            @click="goto('http://www.icjia.state.il.us')"
+            @click="goto('https://icjia.illinois.gov')"
           />
           <h5 style="color: #fff" class="mt-2">
             &copy;&nbsp;2023&nbsp;
-            <a class="sidebar-info" href="http://www.icjia.state.il.us"
+            <a class="sidebar-info" href="https://icjia.illinois.gov"
               >Illinois Criminal Justice Information Authority</a
             >
           </h5>
