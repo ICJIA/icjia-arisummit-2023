@@ -11,7 +11,14 @@ position: 1000
 
 Please register for this event using a short survey by clicking HERE or scanning the QR code below.
 
+<div class="text-xs-center">
+
+  <img src="/qr_code.png" alt="scan me" />
+
+</div>
+
 There are no registration costs for the event; however, all participants must register for the Summit.
+
 If you have questions regarding the registration survey, please contact Caitlyn Barnes, ARI Policy and Project Coordinator, Caitlyn.Barnes@illinois.gov.
 
 ## Lodging:
