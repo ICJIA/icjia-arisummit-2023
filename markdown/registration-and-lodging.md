@@ -9,7 +9,7 @@ position: 1000
 
 ## Registration:
 
-Please register for this event using a short survey by clicking HERE or scanning the QR code below.
+Please register for this event using a short survey by [clicking here](https://icjia.az1.qualtrics.com/jfe/form/SV_bjB0dnlvpXHH4iy) or scanning the QR code below.
 
 <div class="text-xs-center">
 
@@ -23,7 +23,7 @@ If you have questions regarding the registration survey, please contact Caitlyn 
 
 ## Lodging:
 
-Please complete your lodging reservations, if needed, by clicking HERE.
+Please complete your lodging reservations, if needed, by [clicking here](https://www.hilton.com/en/attend-my-event/bmidtdt-946-f4f3f0c9-967a-46da-a9d0-a15fcb5d7734/).
 
 For existing ARI sites, mileage, lodging, and per diem costs should be covered by local program budgets. ARI participants must make lodging reservations on their own or through their ARI-funded programs.
 
