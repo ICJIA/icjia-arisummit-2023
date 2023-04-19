@@ -17,7 +17,7 @@ Please register for this event using a short survey by [clicking here](https://i
 
 </div>
 
-There are no registration costs for the event; however, all participants must register for the Summit.
+There are no registration costs for the event; however, all participants must register for the Summit and lodging.
 
 If you have questions regarding the registration survey, please contact Caitlyn Barnes, ARI Policy and Project Coordinator, Caitlyn.Barnes@illinois.gov.
 
@@ -26,6 +26,8 @@ If you have questions regarding the registration survey, please contact Caitlyn 
 Please complete your lodging reservations, if needed, by [clicking here](https://www.hilton.com/en/attend-my-event/bmidtdt-946-f4f3f0c9-967a-46da-a9d0-a15fcb5d7734/).
 
 For existing ARI sites, mileage, lodging, and per diem costs should be covered by local program budgets. ARI participants must make lodging reservations on their own or through their ARI-funded programs.
+
+Rooms reserved through the ARI block will have a cost of $109/night, which will be allowable as a travel expense due to the conference location.
 
 The DoubleTree has set aside a block of rooms for the nights of Sunday, May 21 and Monday, May 22. Additional nights can be reserved by contacting the DoubleTree directly. Reservations should be made by Monday, May 15.
 
