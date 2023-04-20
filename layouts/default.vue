@@ -33,7 +33,7 @@ export default {
   },
 
   mounted() {
-    console.log(this.$browserDetect)
+    //console.log(this.$browserDetect)
     /**
      * Get all pages in window ...
      */

@@ -31,10 +31,15 @@
               v-if="page.attributes.id === 'home'"
               v-scroll-to="'#home'"
               class="active"
+              @click="getPlausibleEvent(page.attributes.id)"
             >
               Home
             </div>
-            <div v-else v-scroll-to="'#' + page.attributes.id">
+            <div
+              v-else
+              v-scroll-to="'#' + page.attributes.id"
+              @click="getPlausibleEvent(page.attributes.id)"
+            >
               {{ page.attributes.title }}
             </div>
           </div>
@@ -106,6 +111,14 @@ export default {
     })
   },
   methods: {
+    getPlausibleEvent(page) {
+      console.log('page: ', page)
+      plausible('section_clicked', {
+        props: {
+          section: page,
+        },
+      })
+    },
     checkSidebar() {
       if (this.isXs || this.isSm) {
         EventBus.$emit('setSidebar', false)

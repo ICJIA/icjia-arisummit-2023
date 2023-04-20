@@ -56,6 +56,9 @@ module.exports = {
         defer: true,
         'data-domain': 'ariallsites2023.icjia.cloud',
       },
+      {
+        src: '/plausible-section-click.js',
+      },
     ],
   },
 
