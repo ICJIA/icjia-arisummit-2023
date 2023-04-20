@@ -51,6 +51,11 @@ module.exports = {
       {
         src: '//cdnjs.cloudflare.com/ajax/libs/core-js/2.1.4/core.min.js',
       },
+      {
+        src: 'https://analytics.icjia-api.cloud/js/plausible.js',
+        defer: true,
+        'data-domain': 'ariallsites2023.icjia.cloud',
+      },
     ],
   },
 
