@@ -111,11 +111,11 @@ export default {
     })
   },
   methods: {
-    getPlausibleEvent(page) {
-      console.log('page: ', page)
-      plausible('section_clicked', {
+    getPlausibleEvent(section) {
+      console.log('page: ', section)
+      plausible('section_click', {
         props: {
-          section: page,
+          section,
         },
       })
     },
