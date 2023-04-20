@@ -1,10 +1,10 @@
 ---
 id: 'call-for-vital-voices-panelists'
 title: 'Call for Vital Voices Panelists'
-theme: 'white'
+theme: 'light'
 alignment: 'left'
 layout: 'full'
-position: 1003
+position: 950
 ---
 
 ARI staff is seeking your help identifying Vital Voices – current or former ARI participants – who would be interested in participating in a panel during the 2023 ARI All-Sites Summit on Tuesday, May 23, 2023.

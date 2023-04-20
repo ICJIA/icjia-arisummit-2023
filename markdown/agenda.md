@@ -4,7 +4,7 @@ title: 'Agenda'
 theme: 'white'
 alignment: 'left'
 layout: 'full'
-position: 1000
+position: 940
 ---
 
 Coming Soon!
