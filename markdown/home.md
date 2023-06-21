@@ -25,8 +25,18 @@ position: 0
 
 ### Bloomington, IL 61701{.muted}
 
+<!--
+
 <div class="mt-3">
 
 ## [Register Now](https://icjia.az1.qualtrics.com/jfe/form/SV_bjB0dnlvpXHH4iy)
 
 </div>
+
+ -->
+
+<!--
+
+<i aria-hidden="true" id="hamburger" class="v-icon v-icon--link material-icons theme--light dark" style="font-size: 40px;">menu</i>
+
+-->
