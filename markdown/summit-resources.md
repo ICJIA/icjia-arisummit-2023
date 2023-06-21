@@ -114,7 +114,7 @@ Download: [ARI-SitePanels-InformationandPrompts.pdf](ARI-SitePanels-Informationa
 
 </div>
 
-<h2 class="light">Informationals from ARI sites</h2>
+### Informationals from ARI sites
 
 Note: These informationals are current as of May 2023.
 
