@@ -23,7 +23,7 @@ position: 1100
 
 <div style="text-align: center; padding-bottom: 25px; padding-top: 25px;">
 
-[Download Agenda](2023ARIAll-SitesSummit-Agenda.pdf) | [Download Presenter Biographies](2023ARIAll-SitesSummit-Bios.pdf)
+[Download Agenda](2023ARIAll-SitesSummit-Agenda.pdf)&nbsp;|&nbsp;[Download Presenter Biographies](2023ARIAll-SitesSummit-Bios.pdf)
 
 </div>
 
@@ -50,6 +50,7 @@ Download: [2023ARISummit-DataIntegration.pdf](2023ARISummit-DataIntegration.pdf)
 **Centering Impact Stories in Community Supervision Transformation**
 
 - April Bernard, PhD, Chair and Associate Professor of Criminal Justice, Chicago State University
+
   Download: [ARI_SUMMIT_FINAL_AprilBernard_5.22.2023.pdf](ARI_SUMMIT_FINAL_AprilBernard_5.22.2023.pdf)
 
 </div>
@@ -132,7 +133,7 @@ For more information on the ARI network, please contact: Mary Ann Dyar, ARI Prog
 
 - [LaSalle Co. ARI - Problem-Solving Courts](LaSalle_County_PSC_Program_Summaries.pdf)
 
-- [LaSalle Co. ARI – ISPS](LaSalle_Intensive_Prob_Redeploy_ProgramUPDATED_SD-5-25-22.pdf)
+- [LaSalle Co. ARI – ISPS](LaSalle_Intensive_Prob_Redeploy_ProgramUPDATED_SD_5-25-22.pdf)
 
 - [Madison Co. ARI – Drug Court](MadisonDrugCourt_Brochure5-12-23.pdf)
 
